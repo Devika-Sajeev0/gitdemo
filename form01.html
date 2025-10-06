@@ -1,0 +1,48 @@
+<html>
+<head>
+<style>
+#para1{text-align:center;color:red:}
+p{color:blue;}
+
+body{
+background-color:violet;
+}
+
+h1{
+color:grey;
+margin-left:20px;
+}
+</style>
+<link rel="stylesheet" href="style.css">
+
+<title>Text input controls</title>
+</head>
+<body>
+<p id="para1">
+</p>
+<form>
+<h1>Registration Form</h1>
+User ID:<input type="text" name="user_id"/>
+<br>
+Password:<input type="password" name="password"/>
+<br>
+<input type="checkbox" name="maths" value="on">Maths<br>
+<input type="checkbox" name="physics" value="on">Phisics<br>
+<input type="radio" name="gender" value="male">male<br>
+<input type="radio" name="gender" value="female">female<br>
+
+<label for="cars">Choose a car:</label>
+<select id="cars" name="cars">
+<option value="volvo">Volvo</option>
+<option value="sab">Sab</option>
+<option value="fiat">Fiat</option>
+<option value="audi">Audi</option>
+<input type="submit" name="submit" value="Submit"/><br>
+<input type="reset" name="reset" value="Reset"/><br>
+<input type="button" name="ok" value="OK"/><br>
+
+<textarea style="font-family:Arial,Helvetica,sans-serif; background-color:grey;"rows="5" cols="50" name="description">
+</textarea>
+</form>
+</body>
+</html>
